@@ -1,0 +1,20 @@
+{
+  "name": "생활재테크 통합 대시보드",
+  "short_name": "생활재테크",
+  "description": "수원페이, 디지털 온누리상품권, 특판 고금리, 청년미래적금 및 내 실득 추적 대시보드",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
